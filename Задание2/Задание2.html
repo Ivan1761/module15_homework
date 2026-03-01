@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Кнопка с выводом размера экрана</title>
+</head>
+<body>
+
+
+<button id="screenSizeBtn">Показать размеры экрана</button>
+
+<script>
+const button = document.getElementById('screenSizeBtn');
+
+button.addEventListener('click', () => {
+  
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+
+  alert(`Размеры экрана: ${width}px по ширине, ${height}px по высоте`);
+});
+</script>
+
+</body>
+</html>
